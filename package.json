@@ -19,14 +19,14 @@
   "dependencies": {
     "dayjs": "^1.11.23",
     "next": "^15.5.31",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@edge-runtime/vm": "5.0.0",
     "@vercel/ncc": "^0.45.1",
     "@types/node": "^22.20.8",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@types/supertest": "^6.0.3",
     "@vitest/coverage-v8": "^3.2.7",
